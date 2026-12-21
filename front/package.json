@@ -18,7 +18,7 @@
     "date-fns": "^4.4.0",
     "embla-carousel-react": "^8.6.0",
     "html-react-parser": "^6.1.12",
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.94.0",
     "motion": "^13.4.6",
     "next": "16.5.1",
     "react": "19.3.1",
